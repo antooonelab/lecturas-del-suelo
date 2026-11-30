@@ -1,50 +1,106 @@
 <!doctype html>
 <html lang="es">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Lecturas del suelo: materialidad y experiencia peatonal en Valparaíso y Buenos Aires.">
-<title>Lecturas del suelo</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
-</head>
-<body>
-<header class="topbar"><a class="wordmark" href="#" data-go="0">LECTURAS DEL SUELO <span>/ INVESTIGACIÓN</span></a><nav><button data-go="2">VISUALIZACIÓN</button><a href="acerca.html">ACERCA DEL PROYECTO ↗</a></nav></header>
-<main>
-<section class="stage stage-intro active" id="momento-1" aria-label="Introducción">
-  <div class="intro-composition">
-    <div class="soil-animation" aria-hidden="true"><span class="soil-tile"></span><span class="soil-cobble"></span><span class="soil-concrete"></span><span class="soil-tactile"></span><span class="soil-asphalt"></span></div>
-    <h1>LECTURAS<br><em>DEL SUELO</em></h1>
-    <p class="intro-kicker">UNA LECTURA MATERIAL DEL ESPACIO PEATONAL</p>
-  </div>
-  <button class="next-arrow" data-next="1" aria-label="Continuar"><span>↓</span><small>CONTINUAR</small></button>
-  <span class="stage-count">01 — 04</span>
-</section>
-<section class="stage stage-question" id="momento-2" aria-label="Pregunta inicial">
-  <div class="question-content"><p class="eyebrow">ANTES DE CAMINAR, UNA PREGUNTA</p><h2>¿SABEMOS REALMENTE<br>POR DÓNDE <em>CAMINAMOS?</em></h2><p>El suelo suele pasar inadvertido. Sin embargo, sus piezas, texturas, uniones, reparaciones y cambios de nivel forman parte del recorrido: pueden orientar, interrumpir, facilitar o exigir atención al desplazarse.</p><p class="question-emphasis">¿Qué cambia cuando observamos el suelo como parte de la experiencia peatonal?</p></div>
-  <button class="next-arrow light" data-next="2" aria-label="Explorar la visualización"><span>↓</span><small>EXPLORAR</small></button><span class="stage-count">02 — 04</span>
-</section>
-<section class="stage stage-explore" id="momento-3" aria-label="Visualización">
-  <div class="explore-head"><div><p class="eyebrow">01 / EXPLORAR EL REGISTRO</p><h2>UN RECORRIDO,<br><em>CAPAS DE LECTURA.</em></h2></div><p>Explora los recorridos, combina materialidades y condiciones del suelo. Selecciona cada tramo para revisar lo observado.</p></div>
-  <div class="territory-switch" role="tablist" aria-label="Seleccionar territorio"><button class="territory-tab active" data-territory="valpo" role="tab" aria-selected="true">VALPARAÍSO</button><button class="territory-tab" data-territory="ba" role="tab" aria-selected="false">BUENOS AIRES</button><button class="territory-tab" data-territory="compare" role="tab" aria-selected="false">VER EN CONJUNTO</button></div>
-  <div class="visual-layout"><aside class="controls">
-    <div class="control-block"><p class="control-title">MATERIALIDADES</p><p class="control-hint">Puedes activar más de una.</p>
-      <label class="check-row"><input type="checkbox" value="baldosas" class="material-filter"><i class="sample tiles"></i>Baldosas</label>
-      <label class="check-row"><input type="checkbox" value="adoquines" class="material-filter"><i class="sample cobbles"></i>Adoquines</label>
-      <label class="check-row"><input type="checkbox" value="hormigon" class="material-filter"><i class="sample concrete"></i>Hormigón / cemento aparente</label>
-      <label class="check-row"><input type="checkbox" value="asfalto" class="material-filter"><i class="sample asphalt"></i>Asfalto</label>
-      <label class="check-row"><input type="checkbox" value="tactil" class="material-filter"><i class="sample tactile"></i>Pavimento táctil</label>
-      <label class="check-row"><input type="checkbox" value="losas" class="material-filter"><i class="sample slabs"></i>Losas / grandes paños</label>
-    </div>
-    <div class="control-block"><p class="control-title">CONDICIÓN DEL SUELO</p><p class="control-hint">Se superponen a la materialidad.</p>
-      <label class="check-row"><input type="checkbox" value="reparacion" class="condition-filter"><i class="pictogram">R</i>Reparado / parche</label>
-      <label class="check-row"><input type="checkbox" value="en-reparacion" class="condition-filter"><i class="pictogram">↗</i>En reparación</label>
-      <label class="check-row"><input type="checkbox" value="desnivel" class="condition-filter"><i class="pictogram">↕</i>Desnivel / hundimiento</label>
-      <label class="check-row"><input type="checkbox" value="hoyo" class="condition-filter"><i class="pictogram">○</i>Hoyo / pieza rota</label>
-      <label class="check-row"><input type="checkbox" value="verde" class="condition-filter"><i class="pictogram green">✳</i>Área verde / arbolado</label>
-    </div><button class="reset" id="reset-filters">LIMPIAR FILTROS ×</button><p class="legend-note"><b>Cómo leerlo</b><br>Las tramas identifican materialidades. Los pictogramas señalan condiciones registradas. Una condición no reemplaza ni define el material.</p>
-  </aside><div class="map-area"><div class="map-heading"><div><span class="eyebrow" id="territory-kicker">TERRITORIO 01</span><h3 id="territory-title">VALPARAÍSO</h3></div><span class="map-note">RECORRIDO / 7 TRAMOS</span></div>
-    <div id="route-map" class="route-map" aria-label="Trazado esquemático del recorrido"></div><div class="map-footer"><span id="filter-summary">VISTA COMPLETA</span><span>SELECCIONA UN TRAMO PARA LEERLO ↗</span></div><article class="detail-panel" id="detail-panel" aria-live="polite"><div class="detail-empty"><span>↖</span><h4>ELIGE UN TRAMO</h4><p>La información del recorrido aparecerá aquí.</p></div></article>
-  </div></div>
-  <section class="perception"><div><p class="eyebrow">02 / EXPERIENCIA PEATONAL</p><h3>NO SOLO NOS<br>IMPORTA LO<br>QUE <em>PISAMOS.</em></h3></div><div class="perception-copy"><p>La experiencia de caminar también se construye con otras condiciones del entorno. En las valoraciones aparecen factores como el ancho de las calles, la seguridad, la luminosidad, la sombra y la actividad urbana. El suelo convive con todos ellos: no explica por sí solo la experiencia peatonal.</p><div class="quote-grid"><blockquote><span>MÁS VALORADA · VALPARAÍSO</span><b>SERRANO</b></blockquote><blockquote><span>MENOS VALORADA · VALPARAÍSO</span><b>COCHRANE</b></blockquote><blockquote><span>MÁS VALORADA · BUENOS AIRES</span><b>AV. ALICIA M. DE JUSTO</b></blockquote><blockquote><span>MENOS VALORADA · BUENOS AIRES</span><b>AZOPARDO</b></blockquote></div><p class="caveat">Las preferencias no se atribuyen exclusivamente al pavimento: también se mencionaron amplitud, seguridad y condiciones de luz y sombra.</p></div></section>
-  <div class="end-explore"><p>EL RECORRIDO SIGUE ABIERTO.</p><button class="next-arrow inline-next" data-next="0">VOLVER AL INICIO ↑</button><a href="acerca.html">ACERCA DEL PROYECTO ↗</a></div><span class="stage-count">03 — 04</span>
-</section>
-</main><footer><span>LECTURAS DEL SUELO</span><span>VALPARAÍSO / BUENOS AIRES</span><span>INVESTIGACIÓN DE ESPACIO PEATONAL</span></footer>
-</body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lecturas del suelo</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="data.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <strong>ANTONELA BARRÍA MORALES</strong
+        ><a
+          class="workshop"
+          href="https://wiki.ead.pucv.cl/Taller_de_Dise%C3%B1o_de_Servicios_2026"
+          target="_blank"
+          rel="noopener"
+          >Taller de Diseño de Servicios 2026 ↗</a
+        >
+      </div>
+      <a href="acerca.html">ACERCA DEL PROYECTO ↗</a>
+    </header>
+    <main>
+      <section class="stage active" id="intro">
+        <div class="frame">
+          <img
+            id="intro-frame"
+            src="frames/frame-01.webp"
+            alt="Lecturas del suelo"
+          /><button id="start" aria-label="Iniciar exploración"></button>
+        </div>
+      </section>
+      <section class="stage" id="question">
+        <div class="frame">
+          <img
+            id="question-frame"
+            src="frames/frame-24.webp"
+            alt="¿Sabemos realmente por dónde caminamos?"
+          />
+        </div>
+      </section>
+      <section class="stage" id="materials">
+        <h2><small>03 /</small> MATERIALIDADES</h2>
+        <div class="cities">
+          <article>
+            <div class="tiles" id="tiles-valpo"></div>
+            <h3>VALPARAÍSO</h3>
+          </article>
+          <article>
+            <div class="tiles" id="tiles-ba"></div>
+            <h3>BUENOS AIRES</h3>
+          </article>
+        </div>
+        <p class="lead">
+          El suelo que recorremos no es una superficie uniforme. Distintos
+          materiales se encuentran, se interrumpen y se combinan a lo largo de
+          nuestro caminar.
+        </p>
+        <p class="note">
+          Composiciones en movimiento · interpretación gráfica, no proporciones
+          medidas.
+        </p>
+      </section>
+      <section class="stage" id="explore">
+        <h2><small>04 /</small> EXPLORAR EL REGISTRO</h2>
+        <div class="cities figures">
+          <button class="city" data-city="valpo">
+            <div class="shape" id="preview-valpo"></div>
+            <h3>VALPARAÍSO <span>↗</span></h3></button
+          ><button class="city" data-city="ba">
+            <div class="shape" id="preview-ba"></div>
+            <h3>BUENOS AIRES <span>↗</span></h3>
+          </button>
+        </div>
+        <p class="lead">
+          Dos territorios, siete tramos en cada uno. Selecciona una superficie
+          para descubrir su recorrido.
+        </p>
+      </section>
+      <section class="stage" id="compare">
+        <h2><small>05 /</small> LECTURA COMPARATIVA</h2>
+        <div class="switch">
+          <button data-select="valpo">VALPARAÍSO</button
+          ><button data-select="ba">BUENOS AIRES</button>
+        </div>
+        <div class="comparison">
+          <div>
+            <div class="shape" id="detail-shape"></div>
+            <p class="note">Selecciona un tramo para descubrirlo.</p>
+          </div>
+          <div class="info" id="info" aria-live="polite"></div>
+        </div>
+        <p class="comparison-note">
+          Este estudio esta sujeto a cambios; las zonas consideradas fueron estudiadas entre los meses de OCTUBRE - NOVIEMBRE de 2026 por lo que se interpreta un periodo específico.
+        </p>
+      </section>
+    </main>
+    <footer class="navigation">
+      <button id="back"><img src="assets/back.webp" alt="" />ATRÁS</button>
+      <div id="dots" aria-label="Pantallas"></div>
+      <button id="next"><img src="assets/next.webp" alt="" />SIGUIENTE</button>
+    </footer>
+  </body>
+</html>
